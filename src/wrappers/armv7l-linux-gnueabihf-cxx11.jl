@@ -14,20 +14,14 @@ using Pixman_jll
 using Qt6Base_jll
 using Zlib_jll
 JLLWrappers.@generate_wrapper_header("GR")
-JLLWrappers.@declare_library_product(libGKS, "libGKS.so")
 JLLWrappers.@declare_library_product(libGR, "libGR.so")
 JLLWrappers.@declare_library_product(libGR3, "libGR3.so")
 JLLWrappers.@declare_library_product(libGRM, "libGRM.so")
+JLLWrappers.@declare_library_product(libGKS, "libGKS.so")
 JLLWrappers.@declare_executable_product(gksqt)
 JLLWrappers.@declare_executable_product(grplot)
 function __init__()
     JLLWrappers.@generate_init_header(Bzip2_jll, Cairo_jll, FFMPEG_jll, Fontconfig_jll, FreeType2_jll, GLFW_jll, JpegTurbo_jll, libpng_jll, Libtiff_jll, Pixman_jll, Qt6Base_jll, Zlib_jll)
-    JLLWrappers.@init_library_product(
-        libGKS,
-        "lib/libGKS.so",
-        nothing,
-    )
-
     JLLWrappers.@init_library_product(
         libGR,
         "lib/libGR.so",
@@ -43,6 +37,12 @@ function __init__()
     JLLWrappers.@init_library_product(
         libGRM,
         "lib/libGRM.so",
+        nothing,
+    )
+
+    JLLWrappers.@init_library_product(
+        libGKS,
+        "lib/libGKS.so",
         nothing,
     )
 

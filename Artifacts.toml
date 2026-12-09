@@ -1,93 +1,93 @@
 [[GR]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1bfee6da4b6a8ca4747be9bafa37cc40d343e691"
+git-tree-sha1 = "0ddebb871c6ccd9d4cc8585db1259ff1e83ec73e"
 os = "windows"
 
     [[GR.download]]
-    sha256 = "70c86df5676990cc131a4df8132b2c97f9aab932a656b8c447428ba29ba13526"
-    url = "https://github.com/JuliaBinaryWrappers/GR_jll.jl/releases/download/GR-v0.73.27+0/GR.v0.73.27.i686-w64-mingw32-cxx11.tar.gz"
+    sha256 = "c8d3c0aaf9db670128524fd06dd060c736399bfc414e2cefe5c88b83b1ccb6ae"
+    url = "https://github.com/JuliaBinaryWrappers/GR_jll.jl/releases/download/GR-v0.73.28+0/GR.v0.73.28.i686-w64-mingw32-cxx11.tar.gz"
 [[GR]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "01e4f245c9621b82e5bcaa7b25578be2015f8cf6"
+git-tree-sha1 = "c0d66abe38ee00c557ad3ff03005929516b3b4d3"
 os = "windows"
 
     [[GR.download]]
-    sha256 = "b8a4a703df104c9c708434c18dc334e7bbc3ac97bdfefcc9ee082f4e3440ea7a"
-    url = "https://github.com/JuliaBinaryWrappers/GR_jll.jl/releases/download/GR-v0.73.27+0/GR.v0.73.27.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "b844033698aae2f5cbe5211f990e718a14ce0ae74fe79028f366f6a5c81b04fb"
+    url = "https://github.com/JuliaBinaryWrappers/GR_jll.jl/releases/download/GR-v0.73.28+0/GR.v0.73.28.x86_64-w64-mingw32-cxx11.tar.gz"
 [[GR]]
 arch = "aarch64"
-git-tree-sha1 = "409ca6ad26370ca1187eded28b7264d2fde20cd6"
+git-tree-sha1 = "826e27fcb8803397b3adc141a971baed6a92ae34"
 os = "macos"
 
     [[GR.download]]
-    sha256 = "9ddd0f72e279158dc112c779ad24e1b896e708349f0c75a3d5a8959441e6a0f1"
-    url = "https://github.com/JuliaBinaryWrappers/GR_jll.jl/releases/download/GR-v0.73.27+0/GR.v0.73.27.aarch64-apple-darwin.tar.gz"
+    sha256 = "0d18379daf6e084053c6d78d657aa60c867336f49596361ab937c61154e00728"
+    url = "https://github.com/JuliaBinaryWrappers/GR_jll.jl/releases/download/GR-v0.73.28+0/GR.v0.73.28.aarch64-apple-darwin.tar.gz"
 [[GR]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b826cd0714a5073760d8af7d4116ff631f5474bc"
+git-tree-sha1 = "fc0c4ea6acd4de7353656f38436f85d6b02ab61a"
 libc = "glibc"
 os = "linux"
 
     [[GR.download]]
-    sha256 = "d5c125d5e45889f32c6d344bcd59743f1d0d05d6b9c983c5da2f447c489f8879"
-    url = "https://github.com/JuliaBinaryWrappers/GR_jll.jl/releases/download/GR-v0.73.27+0/GR.v0.73.27.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "f6f27f7840e26d9686e06d85c865d7519e8d093881b354bfc1bedca2930dfe51"
+    url = "https://github.com/JuliaBinaryWrappers/GR_jll.jl/releases/download/GR-v0.73.28+0/GR.v0.73.28.aarch64-linux-gnu-cxx11.tar.gz"
 [[GR]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "befa8322da3f3530193d9091aa0a89024cbae27b"
+git-tree-sha1 = "4318cff3e56d9b08e679d95e16294fd61f75e213"
 libc = "glibc"
 os = "linux"
 
     [[GR.download]]
-    sha256 = "e5aa853d502f71ea0e06e15a332004610a5a6c1d25b667320607d0c36e15aca6"
-    url = "https://github.com/JuliaBinaryWrappers/GR_jll.jl/releases/download/GR-v0.73.27+0/GR.v0.73.27.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "f11c036472f81000de3a96a6f8458595b321b26463c3fe2e98c05518ce369f24"
+    url = "https://github.com/JuliaBinaryWrappers/GR_jll.jl/releases/download/GR-v0.73.28+0/GR.v0.73.28.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[GR]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c7770a0e7eb7a9052d7f4f7da55c396832023908"
+git-tree-sha1 = "95a0857c3d81f54c66b14a4ad5a57a166b2e219d"
 libc = "glibc"
 os = "linux"
 
     [[GR.download]]
-    sha256 = "a29713c90195b4a125d8d58fb7c6b7bfe7de623d63f5f3d8c63875be4c4cde83"
-    url = "https://github.com/JuliaBinaryWrappers/GR_jll.jl/releases/download/GR-v0.73.27+0/GR.v0.73.27.i686-linux-gnu-cxx11.tar.gz"
+    sha256 = "36fb9f4779d772c95f129bc142e746436d0661ba96af01d4ccb74c660767583f"
+    url = "https://github.com/JuliaBinaryWrappers/GR_jll.jl/releases/download/GR-v0.73.28+0/GR.v0.73.28.i686-linux-gnu-cxx11.tar.gz"
 [[GR]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "bc064b9ed6f7315eee83e016d0892c2f29584c71"
+git-tree-sha1 = "15222eff344ba3b4bd0df9571b6168ac6c160f52"
 libc = "glibc"
 os = "linux"
 
     [[GR.download]]
-    sha256 = "f4727ee7d405cb09cf236e69924240b65787e449632880e1319024897015d379"
-    url = "https://github.com/JuliaBinaryWrappers/GR_jll.jl/releases/download/GR-v0.73.27+0/GR.v0.73.27.powerpc64le-linux-gnu-cxx11.tar.gz"
+    sha256 = "19323050551a54b9f094b826725b6ef22fb5167bc4466df20526e1e6224f1ec6"
+    url = "https://github.com/JuliaBinaryWrappers/GR_jll.jl/releases/download/GR-v0.73.28+0/GR.v0.73.28.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[GR]]
 arch = "x86_64"
-git-tree-sha1 = "286a3b2cc2f26f2cb0d7962d1f0fbda0fb92c282"
+git-tree-sha1 = "c872b64f84e8a57fa4d2cc6530640e71e5f686df"
 os = "macos"
 
     [[GR.download]]
-    sha256 = "554269ba1607781ef1c1e155c22cdd129a876c4eeac6aa8ed8457c5fe4eb1e87"
-    url = "https://github.com/JuliaBinaryWrappers/GR_jll.jl/releases/download/GR-v0.73.27+0/GR.v0.73.27.x86_64-apple-darwin.tar.gz"
+    sha256 = "8566e2114d03065f5c341938fd1b25438f8b41ba4804a3092d6356ef4f29a3c9"
+    url = "https://github.com/JuliaBinaryWrappers/GR_jll.jl/releases/download/GR-v0.73.28+0/GR.v0.73.28.x86_64-apple-darwin.tar.gz"
 [[GR]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f2fc828cc9725a851729c12ec43ee5527915c388"
+git-tree-sha1 = "eff390d88fa6309a8ada8f703f3a8a2479cda90a"
 libc = "glibc"
 os = "linux"
 
     [[GR.download]]
-    sha256 = "cae56efe8606c20962184a9077d706c48eaf6e575beb6042d58c23808c9bf394"
-    url = "https://github.com/JuliaBinaryWrappers/GR_jll.jl/releases/download/GR-v0.73.27+0/GR.v0.73.27.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "83d270223598e6ae95297ac4bdd4a47527b2543b7dc5e4469540a69b9c35b45e"
+    url = "https://github.com/JuliaBinaryWrappers/GR_jll.jl/releases/download/GR-v0.73.28+0/GR.v0.73.28.x86_64-linux-gnu-cxx11.tar.gz"
 [[GR]]
 arch = "x86_64"
-git-tree-sha1 = "0737a9b61cb13bf3012fa0385dd2a39ff2159bff"
+git-tree-sha1 = "1f60c79d79c72fb25e5da0a184a7da7e74c74a81"
 os = "freebsd"
 
     [[GR.download]]
-    sha256 = "98236eb69af7d05a224e9a52d5683c0587ac38a105adf5a6536cbe5e091610cd"
-    url = "https://github.com/JuliaBinaryWrappers/GR_jll.jl/releases/download/GR-v0.73.27+0/GR.v0.73.27.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "0655107cd82732fd81dff2aeb80b3a3e32424ab7456f0ba47dc3d64602f3a8d6"
+    url = "https://github.com/JuliaBinaryWrappers/GR_jll.jl/releases/download/GR-v0.73.28+0/GR.v0.73.28.x86_64-unknown-freebsd.tar.gz"
